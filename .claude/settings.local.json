@@ -3,7 +3,11 @@
     "allow": [
       "Bash(pip install *)",
       "Bash(python generate_data.py)",
-      "Bash(python3 main.py)"
+      "Bash(python3 main.py)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(pip3 install *)",
+      "Bash(python3 -m venv /home/raafat/Documents/time_series_forecasting/venv)"
     ]
   }
 }
